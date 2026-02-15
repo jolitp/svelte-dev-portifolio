@@ -1,0 +1,7 @@
+{
+  "projectColorizer.workspaceColor": "#9437a4",
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#313b0cff",
+    "titleBar.inactiveBackground": "#2c301cff"
+  }
+}
